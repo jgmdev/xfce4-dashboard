@@ -1,0 +1,315 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Nick Schermer <nick@xfce.org>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# Moo, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Lithuanian (https://app.transifex.com/xfce/teams/16840/lt/)\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n % 10 == 1 && (n % 100 > 19 || n % 100 < "
+"11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? "
+"1 : n % 1 != 0 ? 2: 3);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Skydelis"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "Galbūt, į Gnome apvalkalą panašus skydelis, skirtas Xfce"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Paleisti Dashboard kaip tarnybą fone"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Dashboard nustatymai"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Konfigūruoti Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Dashboard pateikia į Gnome apvalkalo skydelį panašią sąsają, skirtą naudoti "
+"Xfce darbalaukyje."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Skydelis gali būti susietas su bet kuriuo sparčiuoju klavišu, o jį paleidus, "
+"skydelis pateikia esamu metu atvertų programų apžvalgą, taip leisdamas "
+"naudotojui perjungti tarp įvairių programų. Paieškos ypatybė veikia taip "
+"pat, kaip ir Xfce programų paieška, dėl to, ją patogu naudoti programų "
+"paieškai bei paleidimui."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "langų tvarkymas"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "programų tvarkymas"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "tvarkyti"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "paieškos įrankis"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "paieška"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Tik piktograma"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Tik užrašas"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Piktograma ir užrašas"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Numatytasis „Dashboard“ rodinys"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Langai"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Programos"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Neseniai naudoti failai"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Laikrodis"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "Nepavyko užbaigti operacijos."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Užverti"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Rodinys atveriant"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Išvaizda"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Užrašo tekstas"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Rodyti arba slėpti skydelį"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Paleisti fone"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Baigti vykdomo egzemplioriaus darbą"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Iš naujo paleisti vykdomą egzempliorių"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Rodomas rodinys"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Rodyti versiją"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Nepavyko inicijuoti Xfconf: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Ši versija palaiko grafikos sistemą %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Pridėti į mėgstamas"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Šalinti iš mėgstamų"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Darbo sritis %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Ieškoti langų ir programų"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Ieškoti paskiausiai naudotų failų"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Ieškoti programų"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Nustatymai"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "Šio lango negalima perkelti į kitą darbo sritį."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Atverti langai"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "Tarnybos veiksenoje aktyvuoti skydelį iš aktyviojo kampo"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Aktyvavimo kampas"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Viršuje kairėje"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Viršuje dešinėje"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Apačioje kairėje"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Apačioje dešinėje"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Fono permatomumas (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Perėjimo trukmė (ms)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Sklandžiai rodyti ir slėpti skydelį"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Išvalyti paiešką iš naujo atveriant skydelį"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Slėpti mėgstamas programas"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Rodyti visas programas be kategorijų parinkiklio"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Visada paleisti naują programos egzempliorių"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Rodyti langų peržiūras realiuoju laiku"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Pritaikyti langų peržiūras prie turimos vietos"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Rodyti darbo sričių peržiūras realiuoju laiku"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "Slinkti per darbo sritis langų apžvalgoje"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Užverti langą spustelėjus vidurinį pelės mygtuką"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Rodyti paskiausiai naudotus failus"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "Įtraukti GNOME Shell paieškos teikėjus"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Rodyti laikrodžio rodinį"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "Tarnybos veiksenoje prisegti langus antriniuose monitoriuose"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Nepavyko atverti ekrano"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Visos programos"

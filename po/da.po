@@ -1,0 +1,315 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Chris Darnell <chris@cedeel.com>, 2020
+# Aputsiak Niels Janussen <aputtu@gmail.com>, 2020
+# Nick Schermer <nick@xfce.org>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# scootergrisen, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Danish (https://app.transifex.com/xfce/teams/16840/da/)\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Oversigt"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr ""
+"Måske et instrumentbræt til Xfce i stil med det der findes i GNOME Shell"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Start Dashboard som dæmon i baggrunden"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Dashboard-indstillinger"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Konfigurer Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Dashboard giver en grænseflade med et instrumentbræt til Xfce-skrivebordet i "
+"stil med det der findes i GNOME Shell."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Det kan konfigureres til at køre med en hvilken som helst tastaturgenvej og "
+"når den udføres vises en oversigt med programmer som er åbne så brugeren kan "
+"skifte mellem dem. Søgefunktionaliteten virker ligesom i Xfce's "
+"programfinder hvilket gør det nemt at søge efter og starte programmer."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "vindueshåndtering"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "programhåndtering"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "organiser"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "søgeværktøj"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "søg"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Kun ikon"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Kun etiket"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Ikon og etiket"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Dashboards standard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Vinduer"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Programmer"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Seneste filer"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Ur"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "Handlingen kunne ikke fuldføres."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Luk"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Startvisning"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Udseende"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Etikettekst"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Vis eller skjul oversigten"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Start i baggrunden"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Afslut kørende instans"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Genstart kørende instans"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Visning der skal åbnes"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Vis version"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Kunne ikke initialisere Xfconf: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Denne udgave understøtter den grafiske backend %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Fjern fra favoritter"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Tilføj til favoritter"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Arbejdsområde %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Søg efter vinduer og programmer"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Søg efter seneste filer"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Søg efter programmer"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "Dette vindue kan ikke flyttes til et andet arbejdsområde."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Åbne vinduer"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "Aktivér oversigten fra et aktivt hjørne i dæmontilstand"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Aktiveringshjørne"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Øverst til venstre"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Øverst til højre"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Nederst til venstre"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Nederst til højre"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Baggrundens gennemsigtighed (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Varighed af toning (ms)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Ton oversigten ind og ud"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Ryd søgningen når oversigten åbnes igen"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Skjul favoritter"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Vis alle programmer uden kategorivælger"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Start altid en ny instans af programmet"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Vis liveforhåndsvisninger af vinduer"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Tilpas vinduesforhåndsvisningerne til den tilgængelige plads"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Vis liveforhåndsvisninger af arbejdsområder"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "Rul gennem arbejdsområder i vinduesoversigten"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Luk et vindue med den midterste museknap"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Vis seneste filer"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "Medtag søgeudbydere fra GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Vis urvisningen"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "Fastgør vinduer på sekundære skærme i dæmontilstand"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Kan ikke åbne skærmen"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Alle programmer"

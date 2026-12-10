@@ -1,0 +1,320 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Georgios Zarkadas <georgios.zarkadas@gmail.com>, 2020
+# Nick Schermer <nick@xfce.org>, 2024
+# Ápo. <apostolos.papadimitriu@gmail.com>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# Ioannis LM, 2025
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Greek (https://app.transifex.com/xfce/teams/16840/el/)\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Πίνακας ελέγχου"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr ""
+"Ενδεχομένως ένα ταμπλό δραστηριοτήτων όμοιο με αυτό του κελύφους Gnome για "
+"το Xfce"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Εκκίνηση του Dashboard ως υπηρεσία στο παρασκήνιο"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Ρυθμίσεις Dashboard"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Διαμόρφωση Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"To Dashboard παρέχει μια διεπαφή όμοια με την επισκόπηση δραστηριοτήτων του "
+"κελύφους GNOME προς χρήση με το περιβάλλον εργασίας Xfce."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Μπορεί να ρυθμιστεί για να εκτελείται με οποιαδήποτε συντόμευση του "
+"πληκτολογίου και όταν εκτελείται, παρέχει μια επισκόπηση των ανοιχτών "
+"εφαρμογών επιτρέποντας στο χρήστη τη δυνατότητα εναλλαγής μεταξύ των "
+"διαφορετικών εφαρμογών. Η λειτουργία αναζήτησης λειτουργεί όπως η εύρεση "
+"εφαρμογών του Xfce πράγμα που καθιστά βολική την αναζήτηση και την εκκίνηση "
+"εφαρμογών."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "διαχείριση παραθύρων"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "διαχείριση εφαρμογών"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "οργάνωση"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "εργαλείο αναζήτησης"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "αναζήτηση"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Μόνο εικονίδιο"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Μόνο ετικέτα"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Εικονίδιο και ετικέτα"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Προεπιλογή του Dashboard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Παράθυρα"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Εφαρμογές"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Πρόσφατα αρχεία"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Ρολόι"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "Δεν ήταν δυνατή η ολοκλήρωση της λειτουργίας."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Κλείσιμο"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Αρχική προβολή"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Εμφάνιση"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Κείμενο ετικέτας"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Εμφάνιση ή απόκρυψη του πίνακα"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Εκκίνηση στο παρασκήνιο"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Τερματισμός του στιγμιότυπου που εκτελείται"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Επανεκκίνηση του στιγμιότυπου που εκτελείται"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Προβολή προς εμφάνιση"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Εμφάνιση έκδοσης"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Αδυναμία αρχικοποίησης του Xfconf: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Αυτή η έκδοση υποστηρίζει το σύστημα γραφικών %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Αφαίρεση από τα αγαπημένα"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Προσθήκη στα αγαπημένα"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Χώρος εργασίας %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Αναζήτηση παραθύρων και εφαρμογών"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Αναζήτηση πρόσφατων αρχείων"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Αναζήτηση εφαρμογών"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "Αυτό το παράθυρο δεν μπορεί να μετακινηθεί σε άλλον χώρο εργασίας."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Ανοιχτά παράθυρα"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr ""
+"Ενεργοποίηση του πίνακα από μια ενεργή γωνία κατά τη λειτουργία ως υπηρεσία"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Περιοχή ενεργοποίησης"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Επάνω αριστερά"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Επάνω δεξιά"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Κάτω αριστερά"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Κάτω δεξιά"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Διαφάνεια παρασκηνίου (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Διάρκεια μετάβασης (ms)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Σταδιακή εμφάνιση και απόκρυψη του πίνακα"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Εκκαθάριση της αναζήτησης κατά το εκ νέου άνοιγμα του πίνακα"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Απόκρυψη αγαπημένων"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Εμφάνιση όλων των εφαρμογών χωρίς επιλογέα κατηγορίας"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Να εκκινείται πάντα νέο στιγμιότυπο της εφαρμογής"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Εμφάνιση ζωντανής προεπισκόπησης παραθύρων"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Προσαρμογή των προεπισκοπήσεων παραθύρων στον διαθέσιμο χώρο"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Εμφάνιση ζωντανής προεπισκόπησης χώρων εργασίας"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "Κύλιση στους χώρους εργασίας από την επισκόπηση παραθύρων"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Κλείσιμο παραθύρου με το μεσαίο κουμπί του ποντικιού"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Εμφάνιση πρόσφατων αρχείων"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "Συμπερίληψη παρόχων αναζήτησης του GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Εμφάνιση της προβολής ρολογιού"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr ""
+"Καρφίτσωμα παραθύρων στις δευτερεύουσες οθόνες κατά τη λειτουργία ως υπηρεσία"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Δεν είναι δυνατό το άνοιγμα της οθόνης"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Όλες οι εφαρμογές"

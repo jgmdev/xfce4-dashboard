@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Dashboard Settings
+Comment=Configure Dashboard
+GenericName=Dashboard Settings
+TryExec=@bindir@/xfce4-dashboard-settings
+Exec=@bindir@/xfce4-dashboard-settings
+Icon=org.xfce.dashboard
+Categories=XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;
+NotShowIn=GNOME;KDE;Unity;
+Terminal=false
+StartupNotify=true
+X-XfcePluggable=false

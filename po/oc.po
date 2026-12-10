@@ -1,0 +1,316 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Cédric Valmary <cvalmary@yahoo.fr>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# Quentin PAGÈS, 2025
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Occitan (post 1500) (https://app.transifex.com/xfce/teams/"
+"16840/oc/)\n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Tablèu de bòrd"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "Benlèu una inspiracion de Gnome shell per Xfce"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Aviar Dashboard coma demòni en rèireplan"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Paramètres Dashboard"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Configurar Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Dashboard fornís una interfàcia de tablèu de bòrd inspirada de GNOME shell "
+"d’utilizar amb lo burèu Xfce."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Pòt èsser configurat per foncionar sus quin acorchi de clavièr que siá e "
+"quand es executat provesís una vista generala de las aplicacions actualament "
+"dobèrtas permetent a l'utilizaire de bascular entre diferentas aplicacions. "
+"La foncionalitat de recèrca fonciona coma lo cercador d'aplicacions de Xfce "
+"çò que fa venir aisit de la recèrca e aviada d'aplicacions."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "gestion de las fenèstras"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "gestion de las aplicacions"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "organizar"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "aisina de recèrca"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "recèrca"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Sonque l’icòna"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Sonque l’etiqueta"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Icòna e etiqueta"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Vista per defaut de Dashboard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Fenèstras"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Aplicacions"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Fichièrs recents"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Relòtge"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "L’operacion s’es pas poguda acabar."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Tampar"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Vista a la dobertura"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Aparéncia"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Tèxte de l’etiqueta"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Afichar o amagar lo tablèu de bòrd"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Aviar en rèireplan"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Quitar l’instància en execucion"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Reaviar l’instància en execucion"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Vista d’afichar"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Afichar la version"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Impossible d’inicializar Xfconf : %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Aquesta version pren en carga lo motor grafic %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Tirar d’als favorits"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Apondre als favorits"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Espaci de trabalh %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Recercar de fenèstras e d’aplicacions"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Recercar de fichièrs recents"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Recercar d’aplicacions"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Paramètres"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr ""
+"Aquesta fenèstra se pòt pas desplaçar cap a un autre espaci de trabalh."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Fenèstras dobèrtas"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "Activar lo tablèu de bòrd dempuèi un canton actiu en mòde demòni"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Caire d’activacion"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Superior esquèrre"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Superior dreit"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Inferior esquèrre"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Inferior dreit"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Transparéncia del rèireplan (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Durada del fondut (ms)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Afichar e amagar progressivament lo tablèu de bòrd"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Escafar la recèrca en tornar dobrir lo tablèu de bòrd"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Amagar los favorits"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Afichar totas las aplicacions sens selector de categorias"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Aviar totjorn una novèla instància de l’aplicacion"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Afichar los apercebuts de las fenèstras en temps real"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Adaptar los apercebuts de las fenèstras a l’espaci disponible"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Afichar los apercebuts dels espacis de trabalh en temps real"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr ""
+"Percórrer los espacis de trabalh amb la rodeta dins la vista de las fenèstras"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Tampar una fenèstra amb lo boton del mitan de la mirga"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Afichar los fichièrs recents"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "Inclure los provesidors de recèrca de GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Afichar la vista del relòtge"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "Espingolar las fenèstras suls ecrans segondaris en mòde demòni"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Impossible de dobrir l’afichatge"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Totas las aplicacions"

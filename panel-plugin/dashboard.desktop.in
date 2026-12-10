@@ -1,0 +1,8 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Name=Dashboard
+Comment=Toggle dashboard visibility
+Icon=org.xfce.dashboard
+X-XFCE-Module=dashboard
+X-XFCE-Internal=false
+X-XFCE-API=2.0

@@ -1,0 +1,315 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Dušan Kazik <prescott66@gmail.com>, 2020
+# Nick Schermer <nick@xfce.org>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# 785411ef824cced88d3e197f5af1b61a_da6a977 <e5fae5b35c0c625157d991b31e113de3_956341>, 2024
+# Slavko <linux@slavino.sk>, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Slovak (https://app.transifex.com/xfce/teams/16840/sk/)\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 && n "
+">= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Prehľad"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "Dashboard pre Xfce podobný Gnome shellu"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Spustiť Dashboard ako démona na pozadí"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Nastavenia Dashboard"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Nastavenie Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Dashboard poskytuje desktopu Xfce rozhranie podobné dashboardu GNOME shellu."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Môže byť nakonfigurovaný tak, aby sa spúšťal pomocou ľubovoľnej klávesovej "
+"skratky a po spustení poskytuje prehľad aktuálne otvorených aplikácií, čo "
+"umožňuje používateľovi prepínať medzi rôznymi aplikáciami. Funkcia "
+"vyhľadávania funguje ako vyhľadávač aplikácií Xfce, čo uľahčuje vyhľadávanie "
+"a spúšťanie aplikácií."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "správa okien"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "správa aplikácií"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "usporiadať"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "vyhľadávací nástroj"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "vyhľadávanie"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Iba ikona"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Iba popis"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Ikona a popis"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Predvolené zobrazenie Dashboard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Okná"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Aplikácie"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Nedávne súbory"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Hodiny"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "Operáciu sa nepodarilo dokončiť."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Zatvoriť"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Úvodné zobrazenie"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Vzhľad"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Text popisu"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Zobraziť alebo skryť prehľad"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Spustiť na pozadí"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Ukončiť spustenú inštanciu"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Reštartovať spustenú inštanciu"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Zobrazenie, ktoré sa má otvoriť"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Zobraziť verziu"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Nepodarilo sa inicializovať Xfconf: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Toto zostavenie podporuje grafický systém %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Odstrániť z obľúbených"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Pridať do obľúbených"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Pracovný priestor %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Hľadať okná a aplikácie"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Hľadať nedávne súbory"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Hľadať aplikácie"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "Toto okno sa nedá presunúť na iný pracovný priestor."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Otvorené okná"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "V režime démona otvoriť prehľad z aktívneho rohu"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Aktivačný roh"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Vľavo hore"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Vpravo hore"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Vľavo dole"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Vpravo dole"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Priehľadnosť pozadia (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Trvanie prelínania (ms)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Plynule zobrazovať a skrývať prehľad"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Pri opätovnom otvorení prehľadu vymazať vyhľadávanie"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Skryť obľúbené"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Zobraziť všetky aplikácie bez výberu kategórie"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Vždy spustiť novú inštanciu aplikácie"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Zobrazovať živé náhľady okien"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Prispôsobiť náhľady okien dostupnému priestoru"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Zobrazovať živé náhľady pracovných plôch"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "Prechádzať pracovné priestory kolieskom v prehľade okien"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Zavrieť okno stredným tlačidlom myši"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Zobraziť nedávne súbory"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "Zahrnúť poskytovateľov vyhľadávania GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Zobraziť hodiny"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "V režime démona pripínať okná na vedľajších monitoroch"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Nedá sa otvoriť displej"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Všetky aplikácie"

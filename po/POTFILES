@@ -1,0 +1,11 @@
+data/org.xfce.dashboard.desktop.in.in
+data/org.xfce.dashboard-autostart.desktop.in.in
+data/org.xfce.dashboard-settings.desktop.in.in
+data/metainfo/org.xfce.dashboard.metainfo.xml.in
+panel-plugin/button.c
+panel-plugin/dashboard.desktop.in
+src/main.c
+src/dashboard.c
+settings/settings.c
+settings/main.c
+src/categories.c

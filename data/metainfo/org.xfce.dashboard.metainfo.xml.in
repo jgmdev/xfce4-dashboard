@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+	<id>org.xfce.dashboard</id>
+	<metadata_license>CC-BY-3.0</metadata_license>
+	<project_license>GPL-2.0+</project_license>
+	<name>Dashboard</name>
+	<summary>Maybe a Gnome shell like dashboard for Xfce</summary>
+
+	<description>
+		<p>Dashboard provides a GNOME shell dashboard like interface
+		for use with Xfce desktop.
+		</p>
+		<p>It can be configured to run to any keyboard shortcut and
+		when executed provides an overview of applications currently
+		open enabling the user to switch between different applications.
+		The search feature works like Xfce's app finder which makes
+		it convenient to search for and start applications.
+		</p>
+	</description>
+
+	<project_group>XFCE</project_group>
+
+	<provides>
+		<binary>xfce4-dashboard</binary>
+	</provides>
+
+	<launchable type="desktop-id">org.xfce.dashboard.desktop</launchable>
+
+	<kudos>
+		<kudo>HiDpiIcon</kudo>
+		<kudo>ModernToolkit</kudo>
+	</kudos>
+
+	<keywords>
+		<keyword>window management</keyword>
+		<keyword>application management</keyword>
+		<keyword>organize</keyword>
+		<keyword>search tool</keyword>
+		<keyword>search</keyword>
+	</keywords>
+</component>

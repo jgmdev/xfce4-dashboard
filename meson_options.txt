@@ -1,0 +1,41 @@
+option(
+  'panel-plugin',
+  type: 'feature',
+  value: 'auto',
+  description: 'Build the Xfce panel button'
+)
+
+option(
+  'x11',
+  type: 'feature',
+  value: 'auto',
+  description: 'Support X11'
+)
+
+option(
+  'wayland',
+  type: 'feature',
+  value: 'auto',
+  description: 'Support Wayland with layer-shell'
+)
+
+option(
+  'wayland-previews',
+  type: 'feature',
+  value: 'auto',
+  description: 'Capture Wayland window and workspace previews with ext-image-copy-capture'
+)
+
+option(
+  'xcomposite',
+  type: 'feature',
+  value: 'auto',
+  description: 'Build X11 window and workspace previews with XComposite and XDamage',
+)
+
+option(
+  'gnome-shell-search-provider-path',
+  type: 'string',
+  value: '',
+  description: 'Path to GNOME shell search provider (default: $datadir/gnome-shell/search-providers)',
+)

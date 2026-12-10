@@ -1,0 +1,320 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Demiray Muhterem <mdemiray@msn.com>, 2020
+# Necdet Yücel <necdetyucel@gmail.com>, 2020
+# Nick Schermer <nick@xfce.org>, 2020
+# Serdar Sağlam <teknomobil@msn.com>, 2021
+# Xfce Bot <transifex@xfce.org>, 2024
+# Recep, 2024
+# Emin Tufan Çetin <etcetin@gmail.com>, 2024
+# Yaşar Çiv <yasarciv@protonmail.com>, 2024
+# Ufuk Furkan Öztürk, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Turkish (https://app.transifex.com/xfce/teams/16840/tr/)\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Pano"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "Xfce için belki Gnome shell'e benzeyen kumanda paneli"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Dashboard'u arthizmet olarak başlat"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Dashboard ayarları"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Dashboard'ı yapılandır"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Dashboard, Xfce masaüstüyle kullanmak için GNOME kabuğu kumanda paneli "
+"benzeri arayüz sağlar."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Başlatıldığında, açık uygulamaları göstererek kullanıcının farklı "
+"uygulamalar arasında geçiş yapmasını sağlar ve herhangi bir klavye "
+"kısayolunu çalıştırmak üzere yapılandırılabilir. Arama özelliği, Xfce'nin "
+"uygulama bulucusu gibi çalışır, böylece uygulamaları başlatmak ve aramak "
+"kolaylaşır."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "pencere yönetimi"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "uygulama yönetimi"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "düzenle"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "arama aracı"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "arama"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Yalnızca simge"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Yalnızca etiket"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Simge ve etiket"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Dashboard öntanımlısı"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Pencereler"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Uygulamalar"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Son dosyalar"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Saat"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "İşlem tamamlanamadı."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Kapat"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Açılış görünümü"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Etiket metni"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Panoyu göster veya gizle"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Arka planda başlat"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Örneği çalıştırmayı bırak"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Çalışan örneği yeniden başlat"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Gösterilecek görünüm"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Sürümü göster"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Xfconf başlatılamadı: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Bu derleme %s arka ucunu destekler.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Sık kullanılanlardan kaldır"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Sık kullanılanlara ekle"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Çalışma alanı %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Pencerelerde ve uygulamalarda ara"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Son kullanılan dosyalarda ara"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Uygulamalarda ara"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "Bu pencere başka bir çalışma alanına taşınamaz."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Açık pencereler"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "Arka plan hizmeti kipinde etkin köşeden panoyu aç"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Etkinleştirme köşesi"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Sol üst"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Sağ üst"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Sol alt"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Sağ alt"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Arka plan saydamlığı (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Solma süresi (ms)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Panoyu yavaşça göster ve gizle"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Pano yeniden açıldığında aramayı temizle"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Sık kullanılanları gizle"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Kategori seçici olmadan tüm uygulamaları göster"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Her zaman yeni bir uygulama örneği başlat"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Canlı pencere ön izlemelerini göster"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Pencere ön izlemelerini kullanılabilir alana sığdır"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Canlı çalışma alanı ön izlemelerini göster"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr ""
+"Pencere genel görünümünde kaydırarak çalışma alanları arasında geçiş yap"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Pencereyi orta fare düğmesiyle tıklayarak kapat"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Son dosyaları göster"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "GNOME Shell arama sağlayıcılarını dahil et"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Saat görünümünü göster"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "Arka plan hizmeti kipinde ikincil ekranlardaki pencereleri sabitle"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Ekran açılamıyor"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Tüm uygulamalar"

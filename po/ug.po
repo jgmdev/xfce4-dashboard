@@ -1,0 +1,314 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Nick Schermer <nick@xfce.org>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# Gheyret Kenji <gheyret@yahoo.com>, 2024
+# Abduqadir Abliz <sahranbay@gmail.com>, 2025
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Uyghur (https://app.transifex.com/xfce/teams/16840/ug/)\n"
+"Language: ug\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "باشقۇرۇش تاختىسى"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "بەلكىم Xfce غا ماس كېلىدىغان باشقۇرۇش تاختىسىغا ئوخشاش Gnome shell"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Dashboard نى نازارەتچى سۈپىتىدە ئارقا سۇپىدا قوزغىتىدۇ"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Dashboard تەڭشەك"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Dashboard سەپلىمىسى"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Xfce ئۈستەلئۈستى مۇھىتىدا ئىشلىتىلىدىغان Dashboard باشقۇرۇش تاختىسىغا ئوخشاش "
+"GNOME shell  ئارايۈزى تەمىنلەيدۇ."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"ھەر قانداق ھەرپتاختا تېزلەتمىسى ئىجرا قىلىشنى سەپلىگىلى بولىدۇ ھەمدە نۆۋەتتە "
+"ئىجرا قىلىنىۋاتقان پىروگراممىنىڭ قىسقىچە خۇلاسىسىنى كۆرسىتىدۇ، ئىشلەتكۈچى "
+"ئوخشاش بولمىغان پىروگرامما ئارىسىدا ئالماشتۇرالايدۇ. ئىزدەش ئىقتىدارىنىڭ "
+"رولى Xfce دىكى ئەپ ئىزدىگۈچكە ئوخشاش بولۇپ، ئۇ پىروگرامما ئىزدەش ۋە "
+"قوزغىتىشنى ئاسانلاشتۇرىدۇ."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "كۆزنەك باشقۇرۇش"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "پىروگرامما باشقۇرۇش"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "رەتلەش"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "ئىزدەش قورالى"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "ئىزدەش"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "سىنبەلگىلا"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "بەلگىلا"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "سىنبەلگە ۋە بەلگە"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Dashboard نىڭ كۆڭۈلدىكى كۆرۈنۈشى"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "كۆزنەك"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "پىروگرامما"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "يېقىنقى ھۆججەت"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "سائەت"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "مەشغۇلاتنى تاماملىغىلى بولمىدى."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "ياپ(_C)"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "ئېچىلغاندىكى كۆرۈنۈش"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "كۆرۈنۈشى"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "بەلگە تېكىستى"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "باشقۇرۇش تاختىسىنى كۆرسەت ياكى يوشۇر"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "ئارقا سۇپىدا قوزغات"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "ئىجرا قىلىنىۋاتقان ئەمەلىي مىسالدىن چېكىن"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "ئىجرا قىلىنىۋاتقان ئەمەلىي مىسالنى قايتا قوزغات"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "كۆرسىتىدىغان كۆرۈنۈش"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "نەشرىنى كۆرسەت"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Xfconf نى دەسلەپلەشتۈرەلمىدى: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "بۇ نەشرى %s كۆرسىتىش سىستېمىسىنى قوللايدۇ.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "يىغقۇچتىن چىقىرىۋەت"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "يىغقۇچقا قوش"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "خىزمەت رايونى %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "كۆزنەك ۋە پىروگرامما ئىزدە"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "يېقىندا ئىشلەتكەن ھۆججەتنى ئىزدە"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "پىروگرامما ئىزدە"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "تەڭشەك"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "بۇ كۆزنەكنى باشقا خىزمەت رايونىغا يۆتكىگىلى بولمايدۇ."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "ئوچۇق كۆزنەكلەر"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "مۇلازىمەت ھالىتىدە ئېكراننىڭ ئاكتىپ بۇلۇڭىدىن باشقۇرۇش تاختىسىنى ئاچ"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "ئاكتىپلاش بۇلۇڭى"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "سول ئۈستى"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "ئوڭ ئۈستى"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "سول ئاستى"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "ئوڭ ئاستى"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "ئارقا كۆرۈنۈشنىڭ _سۈزۈكلۈكى (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "ئاستا ئۆتۈش _ۋاقتى (مىللىسېكۇنت)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "باشقۇرۇش تاختىسىنى ئاستا-ئاستا كۆرسەت ۋە يوشۇر"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "باشقۇرۇش تاختىسىنى قايتا ئاچقاندا ئىزدەش مەزمۇنىنى تازىلا"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "يىغقۇچنى يوشۇر"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "تۈر تاللىغۇچسىز بارلىق پىروگراممىلارنى كۆرسەت"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "ھەر قېتىم پىروگراممىنىڭ يېڭى نۇسخىسىنى قوزغات"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "كۆزنەكلەرنىڭ شۇئان ئالدىن كۆرۈنۈشىنى كۆرسەت"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "كۆزنەك ئالدىن كۆرۈنۈشىنى ئىشلەتكىلى بولىدىغان بوشلۇققا ماسلاشتۇر"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "خىزمەت رايونلىرىنىڭ شۇئان ئالدىن كۆرۈنۈشىنى كۆرسەت"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "كۆزنەك ئومۇمىي كۆرۈنۈشىدە دومىلىتىپ خىزمەت رايونىنى ئالماشتۇر"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "چاشقىنەكنىڭ ئوتتۇرا توپچىسىنى چېكىپ كۆزنەكنى ياپ"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "يېقىندا ئىشلەتكەن ھۆججەتلەرنى كۆرسەت"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "GNOME Shell ئىزدەش تەمىنلىگۈچىلىرىنى قوش"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "سائەت كۆرۈنۈشىنى كۆرسەت"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "مۇلازىمەت ھالىتىدە قوشۇمچە ئېكراندىكى كۆزنەكلەرنى مۇقىملا"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "كۆرسەتكۈچنى ئاچقىلى بولمىدى"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "بارلىق پىروگرامما"

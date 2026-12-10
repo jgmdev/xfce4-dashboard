@@ -1,0 +1,315 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Yaron Shahrabani <sh.yaron@gmail.com>, 2020
+# gk <genghiskhan@gmx.ca>, 2020
+# Nick Schermer <nick@xfce.org>, 2020
+# 63f334ffc0709ba0fc2361b80bf3c0f0_00ffd1e <ab96c93ca0ac55ba7fa06385427e60dd_878890>, 2020
+# Xfce Bot <transifex@xfce.org>, 2024
+# Elishai Eliyahu <elishai@mailfence.com>, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Hebrew (https://app.transifex.com/xfce/teams/16840/he/)\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 && n % 1 == 0) ? 0 : (n == 2 && n % "
+"1 == 0) ? 1: 2;\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "לוח הבקרה"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "אולי לוח מחוונים דומה Gnome עבור Xfce"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "התחל את Dashboard כשדון ברקע"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "הגדרות Dashboard"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "תצורת Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Dashboard מספק ממשק דומה ללוח מחוונים של מעטפת GNOME לשימוש עם שולחן עבודה "
+"Xfce."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"הוא ניתן להגדרה כך שירוץ מכל קיצור דרך במקלדת וכאשר מופעל הוא מספק סקירה של "
+"ישומים שכרגע פתוחים ומאפשר למשתמש לעבור בין ישומים שונים. תכונת החיפוש עובדת "
+"כמו מוצא הישומים של Xfce והופכת לנח חיפוש והתחלה של ישומים."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "ניהול חלונות"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "ניהול יישומים"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "ארגון"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "כלי חיפוש"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "חיפוש"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "סמל בלבד"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "תווית בלבד"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "סמל ותווית"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "ברירת המחדל של Dashboard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "חלונות"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "יישומים"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "קבצים אחרונים"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "שעון"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "לא ניתן היה להשלים את הפעולה."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_סגור"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "תצוגה בפתיחה"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "מראה"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "טקסט התווית"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "הצגה או הסתרה של לוח הבקרה"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "הפעלה ברקע"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "הפסק להריץ מופע"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "אתחל להריץ מופע"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "התצוגה להצגה"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "הצג גרסה"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "אתחול Xfconf נכשל: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "גרסה זו תומכת במערכת התצוגה %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "הסר מהמועדפים"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "הוסף למועדפים"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "סביבת עבודה %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "חיפוש חלונות ויישומים"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "חיפוש קבצים אחרונים"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "חיפוש יישומים"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "הגדרות"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "אי אפשר להעביר את החלון הזה לסביבת עבודה אחרת."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "חלונות פתוחים"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "הפעלת לוח הבקרה מפינה פעילה במצב שירות"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "פינת הפעלה"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "שמאל עליון"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "ימין עליון"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "שמאל תחתון"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "ימין תחתון"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_שקיפות הרקע (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_משך העמעום (מ״ש)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "הצגה והסתרה הדרגתיות של לוח הבקרה"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "ניקוי החיפוש בפתיחה מחדש של לוח הבקרה"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "הסתרת המועדפים"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "הצגת כל היישומים ללא בורר קטגוריות"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "הפעלה של מופע יישום חדש בכל פעם"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "הצגת תצוגה מקדימה חיה של חלונות"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "התאמת התצוגות המקדימות של החלונות לשטח הזמין"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "הצגת תצוגה מקדימה חיה של סביבות עבודה"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "מעבר בין סביבות עבודה בגלילה בסקירת החלונות"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "סגירת חלון בלחיצה על לחצן העכבר האמצעי"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "הצגת קבצים אחרונים"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "הכללת ספקי החיפוש של GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "הצגת תצוגת השעון"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "הצמדת חלונות בצגים משניים במצב שירות"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "לא ניתן לפתוח את התצוגה"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "כל היישומים"

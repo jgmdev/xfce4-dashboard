@@ -1,0 +1,312 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Сяргей Снапкоўскі, 2020
+# Nick Schermer <nick@xfce.org>, 2020
+# Xfce Bot <transifex@xfce.org>, 2024
+# Źmicier Turok <nashtlumach@gmail.com>, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Belarusian (https://app.transifex.com/xfce/teams/16840/be/)\n"
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Агляд"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "Інтэрфейс Gnome shell для абалонкі Xfce"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Запусціць Dashboard у фонавым рэжыме"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Налады Dashboard"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Наладка Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr "Dashboard падае панэль інструментаў GNOME як інтэрфейс для XFCE."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Яе можна наладзіць для запуску любым спалучэннем клавіш. Пасля запуску "
+"забяспечваецца магчымасць прагляду запушчаных праграм і пераключэння паміж "
+"рознымі праграмамі. Функцыя пошуку працуе як Хfce App finder."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "кіраванне вокнамі"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "кіраванне праграмамі"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "ўпарадкаваць"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "сродак пошуку"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "пошук"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Толькі значок"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Толькі подпіс"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Значок і подпіс"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Прадвызначаны выгляд Dashboard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Вокны"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Праграмы"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Нядаўнія файлы"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Гадзіннік"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "Не ўдалося завяршыць аперацыю."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Закрыць"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Пачатковы выгляд"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Выгляд"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Тэкст подпісу"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Паказаць або схаваць агляд"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Запусціць у фонавым рэжыме"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Выйсці"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Перазапусціць"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Выгляд для паказу"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Паказаць версію"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Не ўдалося ініцыялізаваць Xfconf: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Гэтая зборка падтрымлівае графічную сістэму %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Выдаліць з улюбёнага"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Дадаць ва ўлюбёнае"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Працоўная прастора %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Пошук вокнаў і праграм"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Пошук нядаўніх файлаў"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Пошук праграм"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Налады"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "Гэтае акно немагчыма перамясціць у іншую працоўную прастору."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Адкрытыя вокны"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "Адкрываць агляд з актыўнага кута экрана ў рэжыме службы"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Кут актывацыі"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Уверсе злева"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Уверсе справа"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Унізе злева"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Унізе справа"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Празрыстасць фону (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Працягласць пераходу (мс)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Плаўна паказваць і хаваць агляд"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Ачышчаць пошук пры паўторным адкрыцці агляду"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Схаваць улюбёнае"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Паказваць усе праграмы без выбару катэгорыі"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Заўсёды запускаць новы асобнік праграмы"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Паказваць жывыя мініяцюры акон"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Дапасоўваць мініяцюры акон да даступнай прасторы"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Паказваць жывыя мініяцюры працоўных прастор"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "Гартаць працоўныя прасторы ў аглядзе вокнаў"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Закрываць акно пстрычкай сярэдняй кнопкі мышы"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Паказваць нядаўнія файлы"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "Уключаць пошукавыя службы GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Паказваць гадзіннік"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "Замацоўваць вокны на дадатковых маніторах у рэжыме службы"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Не ўдалося адкрыць дысплей"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Усе праграмы"

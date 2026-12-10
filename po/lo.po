@@ -1,0 +1,309 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# BoneNI, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Lao (https://app.transifex.com/xfce/teams/16840/lo/)\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "ແຜງຄວບຄຸມ"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "ບາງທີອາດເປັນແດຊບອດທີ່ຄ້າຍຄືກັບ GNOME shell ສຳລັບ Xfce"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "ເລີ່ມຕົ້ນ Dashboard ເປັນ daemon ໃນພື້ນຫຼັງ"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "ການຕັ້ງຄ່າ Dashboard"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "ກຳນົດຄ່າ Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr "Dashboard ມອບໜ້າຕ່າງແດຊບອດທີ່ຄ້າຍຄືກັບ GNOME shell ສຳລັບໃຊ້ຮ່ວມກັບເດດທັອບ Xfce."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"ມັນສາມາດຖືກກຳນົດໃຫ້ເຮັດວຽກຜ່ານປຸ່ມລັດຄີບອດ ແລະ "
+"ເມື່ອເປີດໃຊ້ຈະສະແດງພາບລວມຂອງແອັບພລິເຄຊັນທີ່ກຳລັງເປີດຢູ່ "
+"ເພື່ອໃຫ້ຜູ້ໃຊ້ສາມາດສະຫຼັບໄປມາລະຫວ່າງແອັບພລິເຄຊັນຕ່າງໆໄດ້. "
+"ຄຸນສົມບັດການຄົ້ນຫາເຮັດວຽກຄືກັບຕົວຄົ້ນຫາແອັບຂອງ Xfce ເຊິ່ງເຮັດໃຫ້ສະດວກໃນການຄົ້ນຫາ ແລະ "
+"ເລີ່ມຕົ້ນແອັບພລິເຄຊັນ."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "ການຈັດການໜ້າຕ່າງ"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "ການຈັດການແອັບພລິເຄຊັນ"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "ຈັດລະບຽບ"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "ເຄື່ອງມືຄົ້ນຫາ"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "ຄົ້ນຫາ"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "ສະເພາະໄອຄອນ"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "ສະເພາະປ້າຍຊື່"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "ໄອຄອນ ແລະ ປ້າຍຊື່"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "ຄ່າເລີ່ມຕົ້ນຂອງ Dashboard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "ໜ້າຕ່າງ"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "ແອັບພລິເຄຊັນ"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "ໄຟລ໌ທີ່ໃຊ້ຫຼ້າສຸດ"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "ໂມງ"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "ບໍ່ສາມາດດຳເນີນການໃຫ້ສຳເລັດໄດ້."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "ປິດ(_C)"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "ມຸມມອງເມື່ອເປີດ"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "ຮູບລັກສະນະ"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "ຂໍ້ຄວາມປ້າຍຊື່"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "ສະແດງ ຫຼື ເຊື່ອງແຜງຄວບຄຸມ"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "ເລີ່ມໃນເບື້ອງຫຼັງ"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "ປິດໂຕທີ່ກຳລັງເຮັດວຽກຢູ່"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "ເລີ່ມຕົ້ນໂຕທີ່ກຳລັງເຮັດວຽກໃໝ່"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "ມຸມມອງທີ່ຈະສະແດງ"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "ສະແດງເວີຊັນ"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "ບໍ່ສາມາດເລີ່ມ Xfconf ໄດ້: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "ສະບັບນີ້ຮອງຮັບລະບົບສະແດງຜົນ %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "ລຶບອອກຈາກລາຍການທີ່ມັກ"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "ເພີ່ມເຂົ້າໃນລາຍການທີ່ມັກ"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "ພື້ນທີ່ເຮັດວຽກ %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "ຄົ້ນຫາໜ້າຕ່າງ ແລະ ແອັບພລິເຄຊັນ"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "ຄົ້ນຫາໄຟລ໌ທີ່ໃຊ້ຫຼ້າສຸດ"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "ຄົ້ນຫາແອັບພລິເຄຊັນ"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "ການຕັ້ງຄ່າ"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "ບໍ່ສາມາດຍ້າຍໜ້າຕ່າງນີ້ໄປພື້ນທີ່ເຮັດວຽກອື່ນໄດ້."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "ໜ້າຕ່າງທີ່ເປີດຢູ່"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "ເປີດແຜງຄວບຄຸມຈາກມຸມທີ່ໃຊ້ງານໄດ້ໃນໂໝດບໍລິການ"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "ມຸມທີ່ໃຊ້ເປີດໃຊ້ງານ"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "ເທິງຊ້າຍ"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "ເທິງຂວາ"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "ລຸ່ມຊ້າຍ"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "ລຸ່ມຂວາ"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "ຄວາມໂປ່ງໃສຂອງ_ພື້ນຫຼັງ (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_ໄລຍະເວລາຈາງ (ມິນລິວິນາທີ)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "ຄ່ອຍໆ ສະແດງ ແລະ ເຊື່ອງແຜງຄວບຄຸມ"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "ລ້າງການຄົ້ນຫາເມື່ອເປີດແຜງຄວບຄຸມອີກຄັ້ງ"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "ເຊື່ອງລາຍການທີ່ມັກ"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "ສະແດງທຸກແອັບໂດຍບໍ່ມີຕົວເລືອກໝວດໝູ່"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "ເປີດແອັບໃນໂຕໃໝ່ສະເໝີ"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "ສະແດງຕົວຢ່າງປ່ອງຢ້ຽມແບບສົດ"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "ປັບຂະໜາດຕົວຢ່າງປ່ອງຢ້ຽມໃຫ້ພໍດີກັບພື້ນທີ່ທີ່ມີ"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "ສະແດງຕົວຢ່າງພື້ນທີ່ເຮັດວຽກແບບສົດ"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "ເລື່ອນສະຫຼັບພື້ນທີ່ເຮັດວຽກໃນພາບລວມໜ້າຕ່າງ"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "ຄລິກປຸ່ມກາງຂອງເມົາສ໌ເພື່ອປິດໜ້າຕ່າງ"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "ສະແດງໄຟລ໌ທີ່ໃຊ້ຫຼ້າສຸດ"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "ລວມຜູ້ໃຫ້ບໍລິການຄົ້ນຫາຂອງ GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "ສະແດງມຸມມອງໂມງ"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "ປັກໝຸດໜ້າຕ່າງເທິງຈໍຮອງໃນໂໝດບໍລິການ"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "ບໍ່ສາມາດເປີດຈໍສະແດງຜົນໄດ້"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "ແອັບພລິເຄຊັນທັງໝົດ"

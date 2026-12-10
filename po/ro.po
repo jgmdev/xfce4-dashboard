@@ -1,0 +1,318 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the dashboard package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# cip <c1pr1an@tuta.io>, 2020
+# Marius Ghita, 2024
+# Nick Schermer <nick@xfce.org>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# vyper <xvirusxx@gmail.com>, 2024
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-dashboard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 12:41-0400\n"
+"PO-Revision-Date: 2026-12-10 12:45-0400\n"
+"Last-Translator: Dashboard contributors\n"
+"Language-Team: Romanian (https://app.transifex.com/xfce/teams/16840/ro/)\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?"
+"2:1));\n"
+
+#: data/org.xfce.dashboard.desktop.in.in:3
+#: data/org.xfce.dashboard.desktop.in.in:5
+#: data/org.xfce.dashboard-autostart.desktop.in.in:3
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:6 panel-plugin/button.c:99
+#: panel-plugin/button.c:154 panel-plugin/button.c:164
+#: panel-plugin/dashboard.desktop.in:3 src/dashboard.c:1362
+msgid "Dashboard"
+msgstr "Panou de control"
+
+#: data/org.xfce.dashboard.desktop.in.in:4
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:7
+msgid "Maybe a Gnome shell like dashboard for Xfce"
+msgstr "Poate că un shell Gnome ca tablou de bord pentru Xfce"
+
+#: data/org.xfce.dashboard-autostart.desktop.in.in:4
+msgid "Start Dashboard as daemon in background"
+msgstr "Pornește Dashboard ca demon în fundal"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:4
+#: data/org.xfce.dashboard-settings.desktop.in.in:6 panel-plugin/button.c:222
+#: src/dashboard.c:202 settings/main.c:12
+msgid "Dashboard Settings"
+msgstr "Opțiuni Dashboard"
+
+#: data/org.xfce.dashboard-settings.desktop.in.in:5
+msgid "Configure Dashboard"
+msgstr "Configurați Dashboard"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:10
+msgid ""
+"Dashboard provides a GNOME shell dashboard like interface for use with Xfce "
+"desktop."
+msgstr ""
+"Dashboard oferă o interfață asemănătoare tabloului de bord GNOME shell "
+"pentru utilizarea cu mediul grafic de birou Xfce."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:13
+msgid ""
+"It can be configured to run to any keyboard shortcut and when executed "
+"provides an overview of applications currently open enabling the user to "
+"switch between different applications. The search feature works like Xfce's "
+"app finder which makes it convenient to search for and start applications."
+msgstr ""
+"Acesta poate fi configurat pentru a rula la orice comandă rapidă de la "
+"tastatură și, atunci când este executat, oferă o prezentare generală a "
+"aplicațiilor deschise în prezent, permițând utilizatorului să comute între "
+"diferite aplicații. Funcția de căutare funcționează ca și căutătorul de "
+"aplicații al Xfce, ceea ce face ca căutarea și pornirea aplicațiilor să fie "
+"convenabilă."
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:35
+msgid "window management"
+msgstr "gestionarea ferestrelor"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:36
+msgid "application management"
+msgstr "gestionarea aplicațiilor"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:37
+msgid "organize"
+msgstr "organizare"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:38
+msgid "search tool"
+msgstr "instrument de căutare"
+
+#: data/metainfo/org.xfce.dashboard.metainfo.xml.in:39
+msgid "search"
+msgstr "căutare"
+
+#: panel-plugin/button.c:21
+msgid "Icon only"
+msgstr "Doar pictograma"
+
+#: panel-plugin/button.c:22
+msgid "Label only"
+msgstr "Doar eticheta"
+
+#: panel-plugin/button.c:23
+msgid "Icon and label"
+msgstr "Pictogramă și etichetă"
+
+#: panel-plugin/button.c:28
+msgid "Dashboard default"
+msgstr "Valoarea implicită din Dashboard"
+
+#. These tabs share the result grids, so switching scope preserves the query
+#. and tiles.
+#: panel-plugin/button.c:29 src/dashboard.c:1439
+msgid "Windows"
+msgstr "Ferestre"
+
+#: panel-plugin/button.c:30 src/dashboard.c:1440 src/dashboard.c:1448
+msgid "Applications"
+msgstr "Aplicații"
+
+#: panel-plugin/button.c:31 src/dashboard.c:1441
+msgid "Recent files"
+msgstr "Fișiere recente"
+
+#: panel-plugin/button.c:32 src/dashboard.c:1455
+msgid "Clock"
+msgstr "Ceas"
+
+#: panel-plugin/button.c:52 src/dashboard.c:72
+msgid "The operation could not be completed."
+msgstr "Operația nu a putut fi finalizată."
+
+#: panel-plugin/button.c:156 settings/main.c:12
+msgid "_Close"
+msgstr "_Închide"
+
+#: panel-plugin/button.c:161
+msgid "Opening view"
+msgstr "Vizualizare la deschidere"
+
+#: panel-plugin/button.c:162
+msgid "Appearance"
+msgstr "Aspect"
+
+#: panel-plugin/button.c:165
+msgid "Label text"
+msgstr "Textul etichetei"
+
+#: panel-plugin/dashboard.desktop.in:4 src/main.c:19
+msgid "Toggle dashboard visibility"
+msgstr "Arată sau ascunde panoul de control"
+
+#: src/main.c:16
+msgid "Start in the background"
+msgstr "Pornește în fundal"
+
+#: src/main.c:17
+msgid "Quit running instance"
+msgstr "Închide instanța care rulează"
+
+#: src/main.c:18
+msgid "Restart running instance"
+msgstr "Repornește instanța care rulează"
+
+#: src/main.c:21
+msgid "View to show"
+msgstr "Vizualizarea de afișat"
+
+#: src/main.c:22 settings/main.c:24
+msgid "Show version"
+msgstr "Afișează versiunea"
+
+#: src/main.c:44
+#, c-format
+msgid "Could not initialize Xfconf: %s"
+msgstr "Nu s-a putut inițializa Xfconf: %s"
+
+#: src/main.c:108
+#, c-format
+msgid "This build supports the %s backend.\n"
+msgstr "Această versiune acceptă sistemul grafic %s.\n"
+
+#: src/dashboard.c:287
+msgid "Remove from favourites"
+msgstr "Elimină aplicația dintre favorite"
+
+#: src/dashboard.c:287
+msgid "Add to favourites"
+msgstr "Adaugă aplicația între favorite"
+
+#: src/dashboard.c:876
+#, c-format
+msgid "Workspace %u"
+msgstr "Spațiul de lucru %u"
+
+#: src/dashboard.c:1128
+msgid "Search windows and applications"
+msgstr "Caută ferestre și aplicații"
+
+#: src/dashboard.c:1130
+msgid "Search recent files"
+msgstr "Caută fișiere recente"
+
+#: src/dashboard.c:1132
+msgid "Search applications"
+msgstr "Caută aplicații"
+
+#: src/dashboard.c:1404
+msgid "Settings"
+msgstr "Opțiuni"
+
+#: src/dashboard.c:1435
+msgid "This window cannot be moved between workspaces."
+msgstr "Această fereastră nu poate fi mutată în alt spațiu de lucru."
+
+#: src/dashboard.c:1444
+msgid "Open windows"
+msgstr "Ferestre deschise"
+
+#: settings/settings.c:125
+msgid "Activate the dashboard from a hot corner in daemon mode"
+msgstr "Activează panoul de control dintr-un colț activ în modul serviciu"
+
+#: settings/settings.c:127
+msgid "Activation corner"
+msgstr "Colț de activare"
+
+#: settings/settings.c:129
+msgid "Top left"
+msgstr "Stânga sus"
+
+#: settings/settings.c:130
+msgid "Top right"
+msgstr "Dreapta sus"
+
+#: settings/settings.c:131
+msgid "Bottom left"
+msgstr "Stânga jos"
+
+#: settings/settings.c:132
+msgid "Bottom right"
+msgstr "Dreapta jos"
+
+#: settings/settings.c:154
+msgid "_Background transparency (%)"
+msgstr "_Transparența fundalului (%)"
+
+#: settings/settings.c:166
+msgid "_Fade duration (ms)"
+msgstr "_Durata estompării (ms)"
+
+#: settings/settings.c:177
+msgid "Fade the dashboard in and out"
+msgstr "Afișează și ascunde treptat panoul de control"
+
+#: settings/settings.c:178
+msgid "Clear search when reopening the dashboard"
+msgstr "Golește căutarea la redeschiderea panoului de control"
+
+#: settings/settings.c:179
+msgid "Hide favourites"
+msgstr "Ascunde favoritele"
+
+#: settings/settings.c:179
+msgid "Show all applications without a category selector"
+msgstr "Arată toate aplicațiile fără selectorul de categorii"
+
+#: settings/settings.c:180
+msgid "Always launch a new application instance"
+msgstr "Pornește întotdeauna o nouă instanță a aplicației"
+
+#: settings/settings.c:181
+msgid "Show live window previews"
+msgstr "Arată previzualizări în timp real ale ferestrelor"
+
+#: settings/settings.c:184
+msgid "Fit window previews to the available space"
+msgstr "Adaptează previzualizările ferestrelor la spațiul disponibil"
+
+#: settings/settings.c:182
+msgid "Show live workspace previews"
+msgstr "Arată previzualizări în timp real ale spațiilor de lucru"
+
+#: settings/settings.c:183
+msgid "Scroll through workspaces in the window overview"
+msgstr "Derulează prin spațiile de lucru în prezentarea generală a ferestrelor"
+
+#: settings/settings.c:184
+msgid "Middle-click a window to close it"
+msgstr "Închide fereastra cu butonul din mijloc al mausului"
+
+#: settings/settings.c:185
+msgid "Show recent files"
+msgstr "Arată fișierele recente"
+
+#: settings/settings.c:186
+msgid "Include GNOME Shell search providers"
+msgstr "Include furnizorii de căutare GNOME Shell"
+
+#: settings/settings.c:187
+msgid "Show clock view"
+msgstr "Arată ceasul"
+
+#: settings/settings.c:188
+msgid "Pin windows on secondary monitors in daemon mode"
+msgstr "Fixează ferestrele pe monitoarele secundare în modul serviciu"
+
+#: settings/main.c:41
+msgid "Cannot open display"
+msgstr "Nu se poate deschide afișajul"
+
+#: src/categories.c:32
+msgid "All applications"
+msgstr "Toate aplicațiile"

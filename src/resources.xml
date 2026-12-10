@@ -1,0 +1,5 @@
+<gresources>
+  <gresource prefix="/org/xfce/dashboard">
+    <file>dashboard.css</file>
+  </gresource>
+</gresources>

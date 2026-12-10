@@ -1,0 +1,28 @@
+xfce4-dashboard 1.0.0 (2026-12-10)
+==================================
+
+Initial release of Dashboard, a GTK 3 window overview and application
+launcher for Xfce on X11 and Wayland.
+
+- The Windows view selects the previously active window when opened. Use
+  the arrow keys and Enter to switch windows, or drag a window onto a
+  workspace to move it when the window manager supports that action.
+- Type to search across workspaces. Matching windows appear above
+  application launchers. The Applications and Recent files tabs each
+  limit the search to their own results. General search can also include
+  results from installed GNOME Shell search providers.
+- Browse applications by category, add launchers to favourites and drag
+  them into the order you prefer.
+- Window and workspace previews are enabled by default on composited X11
+  and on Wayland compositors that provide the corresponding capture
+  protocols. Live window previews refresh when their contents change.
+  Disable either preview independently to use window icons or labeled
+  workspace buttons.
+- Dashboard follows the current GTK theme. Use xfce4-dashboard-settings
+  to adjust background transparency and fade duration, enable the Recent
+  files and Clock views, or switch workspaces by scrolling the overview.
+- Run xfce4-dashboard --toggle from a keyboard shortcut. Daemon mode also
+  supports opening Dashboard from a configurable hot corner.
+- The optional Xfce panel button toggles Dashboard and offers a choice
+  of opening view. It can show an icon, a custom label or both. Open
+  Dashboard Settings from the button's context menu.

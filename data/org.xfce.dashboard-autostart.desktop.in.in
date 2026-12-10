@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Dashboard
+Comment=Start Dashboard as daemon in background
+TryExec=@bindir@/xfce4-dashboard
+Exec=@bindir@/xfce4-dashboard -d
+Icon=org.xfce.dashboard
+NotShowIn=GNOME;KDE;Unity;
+Terminal=false
+Hidden=true

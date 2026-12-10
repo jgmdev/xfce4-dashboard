@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Dashboard
+Comment=Maybe a Gnome shell like dashboard for Xfce
+GenericName=Dashboard
+TryExec=@bindir@/xfce4-dashboard
+Exec=@bindir@/xfce4-dashboard
+Icon=org.xfce.dashboard
+Categories=System;
+NotShowIn=GNOME;KDE;Unity;
+Terminal=false
