@@ -56,6 +56,24 @@ meson test -C build
 meson install -C build
 ```
 
+### Wayfire setup
+
+Full window and workspace support on Wayfire requires two additional plugins.
+Install both and add their names to the `plugins` list under `[core]` in
+`wayfire.ini`.
+
+- [`xfce-foreign-toplevel-manager`][xfce-toplevel] lets Dashboard show windows
+  on the workspaces they belong to and move them between workspaces.
+- [`ext-image-capture-extras`][capture-extras] provides live previews of
+  windows and workspaces, including covered windows and inactive workspaces.
+
+Also enable `foreign-toplevel`, `ext-toplevel`, and one workspace provider
+(`ext-workspace` or `ext-workspace-manager`). Restart Wayfire after updating
+the plugin list.
+
+[xfce-toplevel]: https://github.com/jgmdev/wayfire-xfce-foreign-toplevel-manager
+[capture-extras]: https://github.com/jgmdev/wayfire-ext-image-capture-extras
+
 ## Wayland protocols
 
 Run `wayland-info` to see which interfaces your compositor provides.
