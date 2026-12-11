@@ -8,6 +8,10 @@ for applications, and launching favourites on X11 and Wayland. GTK 3 widgets
 replace the original Clutter and Cogl rendering stack and follow the desktop's
 GTK theme.
 
+![Window overview with favourite apps and four workspace previews][overview]
+
+[overview]: docs/dashboard-overview.png
+
 ## Usage
 
 Run `xfce4-dashboard` to open the overview. Type to search across workspaces.
